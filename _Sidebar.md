@@ -2,7 +2,8 @@ Warehouse
 =================
 
   * **System**
-    * [ระบบรับเข้าสินค้า](./System-:-Product)
+    * [ระบบจัดซื้อ](./System-:-Purchasing)
+    * [ระบบรับสินค้าเข้าคลัง](./System-:-Goods Receipt)
   * **Database**
     * [Product](./Database-:-Product)
   * **API**
