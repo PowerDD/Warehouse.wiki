@@ -5,7 +5,7 @@ Officer
 <table>
   <tr><td colspan="3"><b>Officer</b></td></tr>
   <tr><td><b>PK</b></td><td><b>id</b></td><td>รหัสพนักงาน</td></tr>
-  <tr><td>
+  <tr><br><br><br><br><br><br>IDX<td>
     </td><td>
       firstname<br>
       lastname<br>
