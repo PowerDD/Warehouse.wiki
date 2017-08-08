@@ -12,6 +12,9 @@ Warehouse System
     * [ระบบลูกหนี้](./ระบบลูกหนี้)
   * **Database**
     * [Product](./Database-:-Product)
+    * [Officer](./Database-:-Officer)
+    * [Supplier](./Database-:-Supplier)
+    * [Customer](./Database-:-Customer)
   * **API**
     * [Product](./API-:-Product)
 
