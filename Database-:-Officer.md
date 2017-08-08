@@ -12,12 +12,18 @@ Officer
       nickname<br>
       birthday<br>
       photo<br>
+      mobile<br>
+      username<br>
+      password<br>
     </td><td>
       ชื่อ<br>
       นามสกุล<br>
       ชื่อเล่น<br>
       วันเกิด<br>
-      รูปภาพ
+      รูปภาพ<br>
+      มือถือ<br>
+      ชื่อผู้ใช้<br>
+      รหัสผ่าน
     </td>
   </tr>
 </table>
