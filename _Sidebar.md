@@ -11,6 +11,8 @@ Warehouse System
     * [ระบบขนส่ง](./ระบบขนส่ง)
     * [ระบบลูกหนี้](./ระบบลูกหนี้)
   * **Database**
+    * [PurchaseHeader](./Database-:-PurchaseHeader)
+    * [PurchaseDetail](./Database-:-PurchaseDetail)
     * [Product](./Database-:-Product)
     * [Officer](./Database-:-Officer)
     * [Supplier](./Database-:-Supplier)
