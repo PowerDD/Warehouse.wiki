@@ -22,3 +22,8 @@ Warehouse System
     * [Product](./API-:-Product)
   * **Layout**
     * [ชั้นวางสินค้า](./ชั้นวางสินค้า)
+
+ตัวอย่างระบบที่น่าสนใจ
+=================
+  * **หุ่นยนต์ในคลังสินค้า**
+    * [Amazon](./Amazon-Warehouse-Robots)
