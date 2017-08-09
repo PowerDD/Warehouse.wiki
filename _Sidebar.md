@@ -20,6 +20,5 @@ Warehouse System
     * [BarcodePackingHeader](./Database-:-BarcodePackingHeader)
   * **API**
     * [Product](./API-:-Product)
-
-API
-=================
+  * **Layout**
+    * [ชั้นวางสินค้า](./ชั้นวางสินค้า)
