@@ -21,9 +21,9 @@ Table : **Member** (ข้อมูลผู้ใช้งานในระบ
 | | company | nvarchar(4) | '0001' | รหัสบริษัทที่ใช้งานระบบอยู่ |
 | | shop | nvarchar(10) | '88888888' | รหัสร้านค้าที่ใช้งานระบบอยู่ |
 | | memberType | nvarchar(32) | 'member' | ประเภทสิทธิ์ของสมาชิกที่ใช้งานระบบอยู่ |
-| | loginCount | nvarchar(8) | 1 | จำนวนครั้งที่เข้าระบบ |
+| | loginCount | nvarchar(8) | 0 | จำนวนครั้งที่เข้าระบบ |
 | | loginDate | datetime |  | วันที่เข้าระบบล่าสุด |
-| | addDate | smalldatetime |  | วันที่เพิ่มข้อมูลเข้าระบบ  |
+| | addDate | smalldatetime | GETDATE() | วันที่เพิ่มข้อมูลเข้าระบบ  |
 | | updateDate | smalldatetime |  | วันที่แก้ไขข้อมูลล่าสุด |
 | | updateBy | nvarchar(10) |  | รหัสสมาชิกที่ทำการแก้ไขข้อมูล |
 ----
