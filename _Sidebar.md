@@ -13,6 +13,8 @@ Warehouse System
   * **Database**
     * [PurchaseHeader](./Database-:-PurchaseHeader)
     * [PurchaseDetail](./Database-:-PurchaseDetail)
+    * [OrderHeader](./Database-:-OrderHeader)
+    * [OrderDetail](./Database-:-OrderDetail)
     * [Product](./Database-:-Product)
     * [Officer](./Database-:-Officer)
     * [Supplier](./Database-:-Supplier)
