@@ -18,9 +18,9 @@ Table : **Member** (ข้อมูลผู้ใช้งานในระบ
 | | facebook | nvarchar(50) | | บัญชี Facebook |
 | | gmail | nvarchar(50) | | บัญชี Gmail (Google) |
 | | active | bit | 1 | ใช้งานระบบได้ (1=ใช้ได้) |
-| | selectedCompany | nvarchar(4) | '0001' | รหัสบริษัทที่ใช้งานระบบอยู่ |
-| | selectedShop | nvarchar(10) | '88888888' | รหัสร้านค้าที่ใช้งานระบบอยู่ |
-| | selectedMemberType | nvarchar(32) | 'member' | ประเภทสิทธิ์ของสมาชิกที่ใช้งานระบบอยู่ |
+| | company | nvarchar(4) | '0001' | รหัสบริษัทที่ใช้งานระบบอยู่ |
+| | shop | nvarchar(10) | '88888888' | รหัสร้านค้าที่ใช้งานระบบอยู่ |
+| | memberType | nvarchar(32) | 'member' | ประเภทสิทธิ์ของสมาชิกที่ใช้งานระบบอยู่ |
 | | loginCount | nvarchar(8) | 1 | จำนวนครั้งที่เข้าระบบ |
 | | loginDate | datetime |  | วันที่เข้าระบบล่าสุด |
 ----
