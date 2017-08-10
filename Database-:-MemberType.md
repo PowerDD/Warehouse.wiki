@@ -5,7 +5,7 @@ Table : **MemberType** (ข้อมูลประเภทของผู้�
 | **PK,FK** | [**company**](./Database-:-Company) | nvarchar(4) | '0001' | รหัสบริษัทที่ใช้งานระบบอยู่ |
 | **PK** | **id** | nvarchar(32) | | รหัสประเภทสมาชิก |
 | | name | nvarchar(50) | | ชื่อประเภทสมาชิก |
-| | levelOrder | nvarchar(4) | '9999' | ลำดับความสำคัญ |
+| | levelOrder | nvarchar(4) | '0' | ลำดับความสำคัญ |
 | | active | bit | 1 | ใช้งานระบบได้ (1=ใช้ได้) |
 | | addDate | smalldatetime | GETDATE() | วันที่เพิ่มข้อมูลเข้าระบบ  |
 | | addBy | nvarchar(10) |  | รหัสสมาชิกที่ทำการเพิ่มข้อมูล |
