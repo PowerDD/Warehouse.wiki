@@ -1,0 +1,1 @@
+[![](https://drive.google.com/uc?export=view&id=0B8LoUjDHDQbIUkhKbDhGUGRMclE)](https://docs.google.com/uc?export=download&id=0B8LoUjDHDQbISFFrLUdlQVR1Tms)
