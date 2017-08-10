@@ -23,6 +23,7 @@ Warehouse System
     * [BarcodePacking](./Database-:-BarcodePacking)
     * [BarcodePackingHeader](./Database-:-BarcodePackingHeader)
     * [Member](./Database-:-Member)
+    * [Employee](./Database-:-Employee)
   * **API**
     * [Product](./API-:-Product)
   * **Layout**
