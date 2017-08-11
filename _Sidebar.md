@@ -12,6 +12,7 @@ Warehouse System
     * [ระบบลูกหนี้](./ระบบลูกหนี้)
   * **Database**
     * [Company](./Database-:-Company)
+    * [Shop](./Database-:-Shop)
     * [Member](./Database-:-Member)
     * [MemberType](./Database-:-MemberType)
     * [MemberCard](./Database-:-MemberCard)
