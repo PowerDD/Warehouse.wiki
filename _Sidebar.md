@@ -11,7 +11,7 @@ Warehouse System
     * [ระบบขนส่ง](./ระบบขนส่ง)
     * [ระบบลูกหนี้](./ระบบลูกหนี้)
   * [**Database**](./Database)
-    * [Company](./Database-:-Company)
+    * [Hub](./Database-:-Hub)
     * [Shop](./Database-:-Shop)
     * [Member](./Database-:-Member)
     * [MemberType](./Database-:-MemberType)
