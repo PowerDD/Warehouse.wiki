@@ -10,7 +10,7 @@ Warehouse System
     * [ระบบตรวจสอบข้อมูลสินค้า](./ระบบตรวจสอบข้อมูลสินค้า)
     * [ระบบขนส่ง](./ระบบขนส่ง)
     * [ระบบลูกหนี้](./ระบบลูกหนี้)
-  * **Database**
+  * [**Database**](./Database)
     * [Company](./Database-:-Company)
     * [Shop](./Database-:-Shop)
     * [Member](./Database-:-Member)
