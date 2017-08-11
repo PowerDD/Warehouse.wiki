@@ -4,7 +4,9 @@ Table : **Company** (ข้อมูลบริษัทที่ใช้ง�
 |:-:|-|-|-|-|
 | **PK** | **id** | nvarchar(4) | | รหัสบริษัท |
 | | name | nvarchar(50) | | ชื่อบริษัท |
+| | levelOrder | nvarchar(4) | '0' | ลำดับความสำคัญ |
 | | active | bit | 1 | ใช้งานระบบได้ (1=ใช้ได้) |
 | | addDate | smalldatetime | GETDATE() | วันที่เพิ่มข้อมูลเข้าระบบ  |
+| | addBy | nvarchar(10) |  | รหัสสมาชิกที่ทำการเพิ่มข้อมูล |
 | | updateDate | smalldatetime |  | วันที่แก้ไขข้อมูลล่าสุด |
 | | updateBy | nvarchar(10) |  | รหัสสมาชิกที่ทำการแก้ไขข้อมูล |
